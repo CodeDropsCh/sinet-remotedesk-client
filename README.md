@@ -4,7 +4,7 @@
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6.svg)](#building-the-executable)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg)](#requirements)
 
-**SiNet RemoteDesk Client** is an open-source, lightweight remote desktop and technical support client for Windows, developed and maintained by **Tiago Britto** ([CodeDropsCh](https://github.com/CodeDropsCh)).
+**SiNet RemoteDesk Client** is an open-source, lightweight remote desktop and technical support client for Windows, developed and maintained by **Tiago de Mello Britto** ([CodeDropsCh](https://github.com/CodeDropsCh)).
 
 It provides fast WebSocket screen streaming, bidirectional clipboard synchronization, file transfer, optional Windows Service elevation for UAC prompts, and UI accessibility inspection — distributed as a standalone Windows executable (`RemoteDesk_Cliente.exe`).
 
@@ -84,5 +84,5 @@ The standalone binary is generated at `src\dist\RemoteDesk_Cliente.exe`.
 
 ## Maintainer & License
 
-Maintained by **Tiago Britto** (`CodeDropsCh`).  
+Maintained by **Tiago de Mello Britto** (`CodeDropsCh`).  
 Released under the [MIT License](LICENSE).
