@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.exe
+*.zip
+*.log
+config.json
+.env
+*.pfx
+*.p12
+*.snk
+*.key
